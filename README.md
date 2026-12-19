@@ -7,11 +7,6 @@
 
 ### I'm a Retro game nerd, Developer, Maker and DIY Enthusiast!!
 
-- ✏️ I’m currently studying cyber security
-- 🔭 Working on various personal projects
-- ❤️ Interests: Retro games, Cats, Electronics, and Coding
-- ⚡ Fun fact: I walked through the entire uk from Land’s end to John o’Groats
-- 💬 Passionate about: Cyber Security, Ethical Hacking, Bitcoin, and Philosophy
 - 📫 How to reach me: [![Linkedin: timmy-b-317095193](https://img.shields.io/badge/-Timmy%20Bergkvist-blue?style=plastic&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/timmy-b-317095193/)](https://www.linkedin.com/in/timmy-b-317095193/)
 ##
 
